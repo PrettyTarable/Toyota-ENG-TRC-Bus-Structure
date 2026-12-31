@@ -1,6 +1,6 @@
 # Toyota ENG / TRC communication study
 
-Can a 2001 4Runner Limited skid-control ECU recognize a 2003 Sequoia SR5 2UZ-FE ECM? The swapped truck reports C1203 again immediately after a VSC clear, even with the engine off. With its original 5VZ-FE ECM temporarily reconnected, the same VSC reported zero codes in five saved samples.
+Looking to Document the TRC/ENG bus structure on the Late 90s/early 2000s era Toyota vehicles.  Specifically I am looking at the communication differences between a 2001 4runner 5VZ ecu and a 2003 Sequoia 2UZ ecu but I expect this data will have wider applications for engine swaps.  The goal is to create a microcontroller based module that can allow communication after engine swaps to maintain electronic traction control and e-LSD systems.
 
 This repository gives other researchers the digital captures, decoded messages and assumptions needed to check that comparison. **No individual bit has been confirmed to cause C1203 or C1201.** The 5VZ test used a partial harness with disconnected inputs. Its engine fault status is unknown.
 
