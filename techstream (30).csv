@@ -1,6 +1,0 @@
-ecm,scope_context,first_seen_in,recording,sample,ticks,number_DTC,engine_rpm,speed_km_h,throttle_raw,yaw_deg_s,zero_yaw_deg_s,steering_raw_hex,payload_hex
-5VZ,C by same uploaded archive,TSE inside clear ZIP,Data stream workimg,1,11570657,0,0,0,0,-1,0,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 00 00 00 00 7F 80 83 FF 00 08 00
-5VZ,C by same uploaded archive,TSE inside clear ZIP,Data stream workimg,2,11575003,0,0,0,0,0,0,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 00 00 00 00 80 80 83 FF 00 08 00
-5VZ,C by same uploaded archive,TSE inside clear ZIP,Data stream workimg,3,11579540,0,0,0,0,0,0,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 00 00 00 00 80 80 83 FF 00 08 00
-5VZ,C by same uploaded archive,TSE inside clear ZIP,Data stream workimg,4,11583846,0,0,0,0,0,0,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 00 00 00 00 80 80 83 FF 00 08 00
-5VZ,C by same uploaded archive,TSE inside clear ZIP,Data stream workimg,5,11588222,0,0,0,0,0,0,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 00 00 00 00 80 80 83 FF 00 08 00
