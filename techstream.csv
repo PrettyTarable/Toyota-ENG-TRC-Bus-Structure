@@ -1,0 +1,66 @@
+ecm,scope_context,first_seen_in,recording,sample,ticks,number_DTC,engine_rpm,speed_km_h,throttle_raw,yaw_deg_s,zero_yaw_deg_s,steering_raw_hex,payload_hex
+2UZ,No unique scope match,TSE initial,output,1,222259,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,No unique scope match,TSE initial,output,2,226645,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,No unique scope match,TSE initial,output,3,231012,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,No unique scope match,TSE initial,output,4,235468,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,No unique scope match,TSE initial,output,5,239985,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,No unique scope match,TSE initial,output,6,244401,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,No unique scope match,TSE initial,output,7,248877,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,No unique scope match,TSE initial,output,8,253414,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,No unique scope match,TSE initial,output,9,258651,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,No unique scope match,TSE initial,output,10,263038,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,No unique scope match,TSE initial,output,11,267514,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,Separate from S3 by acquisition history,TSE initial,running,1,378674,2,1143,0,0,127,127,83 FF,01 00 00 00 00 00 00 7F 82 00 00 00 00 04 77 00 FF FF 83 FF 00 08 02
+2UZ,Separate from S3 by acquisition history,TSE initial,running,2,383120,2,1142,0,0,127,127,83 FF,01 00 00 00 00 00 00 7F 82 00 00 00 00 04 76 00 FF FF 83 FF 00 08 02
+2UZ,Separate from S3 by acquisition history,TSE initial,running,3,387547,2,1138,0,0,127,127,83 FF,01 00 00 00 00 00 00 7F 82 00 00 00 00 04 72 00 FF FF 83 FF 00 08 02
+2UZ,No unique scope match,TSE initial,throttle sweep,1,447523,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,No unique scope match,TSE initial,throttle sweep,2,451969,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,No unique scope match,TSE initial,throttle sweep,3,456486,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,No unique scope match,TSE initial,throttle sweep,4,460982,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,No unique scope match,TSE initial,throttle sweep,5,465599,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,No unique scope match,TSE initial,throttle sweep,6,470146,2,0,0,19,127,127,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 13 00 00 00 FF FF 83 FF 00 08 02
+2UZ,No unique scope match,TSE initial,throttle sweep,7,474642,2,0,0,19,127,127,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 13 00 00 00 FF FF 83 FF 00 08 02
+2UZ,No unique scope match,TSE initial,throttle sweep,8,479098,2,0,0,19,127,127,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 13 00 00 00 FF FF 83 FF 00 08 02
+2UZ,No unique scope match,TSE initial,throttle sweep,9,483605,2,0,0,184,127,127,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 B8 00 00 00 FF FF 83 FF 00 08 02
+2UZ,No unique scope match,TSE initial,throttle sweep,10,488161,2,0,0,184,127,127,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 B8 00 00 00 FF FF 83 FF 00 08 02
+2UZ,No unique scope match,TSE initial,throttle sweep,11,492638,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,No unique scope match,TSE initial,throttle sweep,12,497064,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,No unique scope match,TSE initial,throttle sweep,13,501671,2,0,0,112,127,127,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 70 00 00 00 FF FF 83 FF 00 08 02
+2UZ,S4 by session and archived pairing,TSE (1),throttle sweep 2 KOEO,1,745682,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 82 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,S4 by session and archived pairing,TSE (1),throttle sweep 2 KOEO,2,750158,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,S4 by session and archived pairing,TSE (1),throttle sweep 2 KOEO,3,754494,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,S4 by session and archived pairing,TSE (1),throttle sweep 2 KOEO,4,758801,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,S4 by session and archived pairing,TSE (1),throttle sweep 2 KOEO,5,763257,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,S4 by session and archived pairing,TSE (1),throttle sweep 2 KOEO,6,767653,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,S4 by session and archived pairing,TSE (1),throttle sweep 2 KOEO,7,772110,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 82 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,S4 by session and archived pairing,TSE (1),throttle sweep 2 KOEO,8,776636,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 82 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,S4 by session and archived pairing,TSE (1),throttle sweep 2 KOEO,9,780993,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,S4 by session and archived pairing,TSE (1),throttle sweep 2 KOEO,10,785489,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 82 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,S4 by session and archived pairing,TSE (1),throttle sweep 2 KOEO,11,789915,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,S4 by session and archived pairing,TSE (1),throttle sweep 2 KOEO,12,794382,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,S4 by session and archived pairing,TSE (1),throttle sweep 2 KOEO,13,798878,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,S4 by session and archived pairing,TSE (1),throttle sweep 2 KOEO,14,803365,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,S4 by session and archived pairing,TSE (1),throttle sweep 2 KOEO,15,807871,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 82 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,S4 by session and archived pairing,TSE (1),throttle sweep 2 KOEO,16,812368,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,S4 by session and archived pairing,TSE (1),throttle sweep 2 KOEO,17,816854,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,S4 by session and archived pairing,TSE (1),throttle sweep 2 KOEO,18,821250,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 82 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,S4 by session and archived pairing,TSE (1),throttle sweep 2 KOEO,19,825687,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,S4 by session and archived pairing,TSE (1),throttle sweep 2 KOEO,20,830163,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 82 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,S4 by session and archived pairing,TSE (1),throttle sweep 2 KOEO,21,834630,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 82 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,S4 by session and archived pairing,TSE (1),throttle sweep 2 KOEO,22,839126,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,S4 by session and archived pairing,TSE (1),throttle sweep 2 KOEO,23,843402,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 82 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,S4 by session and archived pairing,TSE (1),throttle sweep 2 KOEO,24,847728,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,S4 by session and archived pairing,TSE (1),throttle sweep 2 KOEO,25,852205,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,S4 by session and archived pairing,TSE (1),throttle sweep 2 KOEO,26,856601,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 7F 82 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,S4 by session and archived pairing,TSE (1),throttle sweep 2 KOEO,27,860978,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,S4 by session and archived pairing,TSE (1),throttle sweep 2 KOEO,28,865424,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,S4 by session and archived pairing,TSE (1),throttle sweep 2 KOEO,29,870011,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 82 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,S4 by session and archived pairing,TSE (1),throttle sweep 2 KOEO,30,874497,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 82 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,S4 by session and archived pairing,TSE (1),throttle sweep 2 KOEO,31,878953,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 82 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,S4 by session and archived pairing,TSE (1),throttle sweep 2 KOEO,32,883430,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,S4 by session and archived pairing,TSE (1),throttle sweep 2 KOEO,33,887856,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 82 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,S4 by session and archived pairing,TSE (1),throttle sweep 2 KOEO,34,892273,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,S4 by session and archived pairing,TSE (1),throttle sweep 2 KOEO,35,896699,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,S4 by session and archived pairing,TSE (1),throttle sweep 2 KOEO,36,901145,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,S4 by session and archived pairing,TSE (1),throttle sweep 2 KOEO,37,905642,2,0,0,0,127,127,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 00 00 00 00 FF FF 83 FF 00 08 02
+2UZ,S4 by session and archived pairing,TSE (1),throttle sweep 2 KOEO,38,910048,2,0,0,60,127,127,83 FF,01 00 00 00 00 00 00 80 83 00 00 00 3C 00 00 00 FF FF 83 FF 00 08 02
